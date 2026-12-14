@@ -179,32 +179,7 @@
     cursor:pointer;
 }
 /*
-一行一个按钮的版本先留着，现在用的是下面横排的：
-.post-buttons {
-    display:flex;
-    flex-direction:column;
-    gap:8px;
-    margin-top:14px;
-}
-.post-link {
-    display:block;
-    padding:10px 14px;
-    border:1px solid #e6e0f2;
-    border-radius:10px;
-    background:#fff;
-    color:#333;
-    text-decoration:none;
-    box-shadow:0 1px 3px rgba(0,0,0,0.04);
-    transition:border-color 0.2s, color 0.2s, transform 0.1s;
-}
-.post-link:hover {
-    border-color:#b9a7e6;
-    color:#6b4fa8;
-    background:#faf8ff;
-}
-*/
-
-/* 横着排列的按钮 */
+横着排列的按钮版本先留着：
 .post-buttons {
     display:flex;
     flex-wrap:wrap;
@@ -226,6 +201,31 @@
     border-color:#b9a7e6;
     color:#6b4fa8;
     transform:translateY(-1px);
+}
+*/
+
+/* 一行一个按钮（每组一张卡片） */
+.post-buttons {
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    margin-top:14px;
+}
+.post-link {
+    display:block;
+    padding:10px 14px;
+    border:1px solid #e6e0f2;
+    border-radius:10px;
+    background:#fff;
+    color:#333;
+    text-decoration:none;
+    box-shadow:0 1px 3px rgba(0,0,0,0.04);
+    transition:border-color 0.2s, color 0.2s, transform 0.1s;
+}
+.post-link:hover {
+    border-color:#b9a7e6;
+    color:#6b4fa8;
+    background:#faf8ff;
 }
 
 /* 文章内容页 */
