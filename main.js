@@ -243,7 +243,9 @@ function renderPostList(root, tabId)
         data.groups.forEach(group =>
         {
             const details = document.createElement("details");
-            details.className = "post-group article-section";
+            // 一行一个按钮的卡片样式先留着：
+            // details.className = "post-group article-section";
+            details.className = "post-group";
             details.dataset.tocType = "parent";
             details.dataset.toc = group.title;
             details.open = true;
