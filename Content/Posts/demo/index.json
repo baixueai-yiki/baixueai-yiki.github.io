@@ -1,4 +1,16 @@
 {
   "tab": "demo",
-  "groups": []
+  "groups": [
+    {
+      "title": "游戏拆解",
+      "folder": "游戏拆解",
+      "items": [
+        {
+          "title": "放生线条游戏拆解",
+          "path": "Content/Posts/demo/游戏拆解/放生线条游戏拆解.pdf",
+          "kind": "pdf"
+        }
+      ]
+    }
+  ]
 }
