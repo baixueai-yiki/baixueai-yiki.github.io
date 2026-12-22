@@ -54,6 +54,17 @@
           "kind": "pdf"
         }
       ]
+    },
+    {
+      "title": "游戏设计",
+      "folder": "游戏设计",
+      "items": [
+        {
+          "title": "关于游戏数值设计的思考",
+          "path": "Content/Posts/demo/游戏设计/关于游戏数值设计的思考.pdf",
+          "kind": "pdf"
+        }
+      ]
     }
   ]
 }
