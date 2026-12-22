@@ -13,22 +13,33 @@
       ]
     },
     {
-      "title": "其他",
-      "folder": "其他",
+      "title": "思考",
+      "folder": "思考",
       "items": [
         {
           "title": "关于幸福的运作逻辑",
-          "path": "Content/Posts/demo/其他/关于幸福的运作逻辑.pdf",
+          "path": "Content/Posts/demo/思考/关于幸福的运作逻辑.pdf",
           "kind": "pdf"
         },
         {
           "title": "存在本身对于他人的意义",
-          "path": "Content/Posts/demo/其他/存在本身对于他人的意义.pdf",
+          "path": "Content/Posts/demo/思考/存在本身对于他人的意义.pdf",
           "kind": "pdf"
         },
         {
           "title": "爱与幸福的概念",
-          "path": "Content/Posts/demo/其他/爱与幸福的概念.pdf",
+          "path": "Content/Posts/demo/思考/爱与幸福的概念.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
+      "title": "教学",
+      "folder": "教学",
+      "items": [
+        {
+          "title": "如何伪装成人类",
+          "path": "Content/Posts/demo/教学/如何伪装成人类.pdf",
           "kind": "pdf"
         }
       ]
