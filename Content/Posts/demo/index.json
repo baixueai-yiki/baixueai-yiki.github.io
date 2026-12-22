@@ -2,6 +2,38 @@
   "tab": "demo",
   "groups": [
     {
+      "title": "世界观设计",
+      "folder": "世界观设计",
+      "items": [
+        {
+          "title": "幻想世界系世界观个人总结小集",
+          "path": "Content/Posts/demo/世界观设计/幻想世界系世界观个人总结小集.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
+      "title": "其他",
+      "folder": "其他",
+      "items": [
+        {
+          "title": "关于幸福的运作逻辑",
+          "path": "Content/Posts/demo/其他/关于幸福的运作逻辑.pdf",
+          "kind": "pdf"
+        },
+        {
+          "title": "存在本身对于他人的意义",
+          "path": "Content/Posts/demo/其他/存在本身对于他人的意义.pdf",
+          "kind": "pdf"
+        },
+        {
+          "title": "爱与幸福的概念",
+          "path": "Content/Posts/demo/其他/爱与幸福的概念.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
       "title": "游戏拆解",
       "folder": "游戏拆解",
       "items": [
